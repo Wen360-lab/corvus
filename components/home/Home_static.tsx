@@ -23,9 +23,9 @@ export default function Home_static() {
       </div>
 
       <div className="flex flex-col gap-4 items-center justify-center">
-        <p className="font-sans text-3xl text-white">Laisser libre cours à sa créativité.</p>
+        <p className="font-sans text-3xl text-white text-center">Laisser libre cours à sa créativité.</p>
         <div className="flex gap-2 items-center justify-center">
-          <p className="font-sans text-xl text-white/80">Site temporairement à l&apos;arrêt...</p>
+          <p className="font-sans text-xl text-white/80 text-center">Site temporairement à l&apos;arrêt...</p>
           <Ban className="text-white/80" />
         </div>
       </div>
