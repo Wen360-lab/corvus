@@ -10,6 +10,7 @@
   },
   "dependencies": {
     "corvus_project": "link:",
+    "lucide-react": "^1.96.0",
     "motion": "^14.6.0",
     "next": "16.4.2",
     "react": "19.3.0",
